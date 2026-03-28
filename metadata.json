@@ -1,0 +1,5 @@
+{
+  "name": "Grid Splitter",
+  "description": "A professional tool to split 3x3 grid images into 9 individual frames with original resolution.",
+  "requestFramePermissions": []
+}
